@@ -1,6 +1,5 @@
-## 💡 Sobre o Projeto
+Proffy é uma plataforma para conexão professores e alunos.<br>
 
-Criação do Proffy, uma plataforma para conexão professores e alunos.<br>
 💻 **Acesse o Front-end [aqui](https://github.com/dxwebster/NLW2-Proffy/tree/master/web)** | 
 📱 **Acesse o Mobile [aqui](https://github.com/dxwebster/NLW2-Proffy/tree/master/mobile)** |
 
@@ -22,8 +21,3 @@ O projeto foi desenvolvido utilizando as seguintes tecnologias:
 - Ir para a pasta: `cd NLW02-Proffy-API`
 - Instalar dependências: `yarn install`
 - Rodar Aplicação: `yarn start`
-
-
-# Como criar esse projeto do zero
-Vamos iniciar a construção da API back-end da nossa aplicação, para isso o Node e o Yarn já devem estar instalados.
-Criar uma pasta 'server' para escrever todo o back-end.
